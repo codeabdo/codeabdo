@@ -1,34 +1,20 @@
-# Hi, I'm Abdelrahman Magdy 👋
+# Hi, I'm Abdelrahman Magdy
 
-### 📊 Business Intelligence & Data Analyst Student
+### Business Intelligence & Data Analyst Student
 
-Business Intelligence student at Helwan National University, interested in data analysis, business intelligence, data visualization, and building data-driven solutions.
+Business Intelligence student at Helwan National University. I clean data, model it, and build dashboards that answer a specific business question.
 
-My goal is to transform raw data into meaningful insights that support better business decisions.
+[LinkedIn](https://www.linkedin.com/in/abdelrahman-magdy-dev/) · [Email](mailto:mjdyb659@gmail.com) · [WhatsApp](https://wa.me/201017502446)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-magdy-dev/) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201017502446) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mjdyb659@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codeabdo)
+## Projects
 
----
-
-## 🛠️ Technical Skills
-
-**📈 Data Analysis**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**📊 Business Intelligence & Visualization**<br>
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-
-**💻 Development & Tools**<br>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=flat-square)
-
-Also: Full-Stack Development
-
----
-
-## 🚀 Featured Projects
-
-| Project | Stack | Impact |
+| Project | What it does | Tools |
 |---|---|---|
-| [**Spotify Data Cleaning**](https://github.com/codeabdo/Spotify_Data_Cleaning) | Python, Pandas, NumPy | Cleaned a 10K-track dataset: missing values, outliers, and invalid entries |
-| [**SuperStore Sales Dashboard**](https://github.com/codeabdo/SuperStore_Sales_Dashboard) | Excel, Power Query, Power Pivot | Interactive dashboard on a Star Schema model with KPIs, trends, and slicers |
-| [**Supply Chain Analytics Dashboard**](https://github.com/codeabdo/Supplychai_Analytics_Dashboard) | Excel, Power Query, Power Pivot | Supply chain performance analytics dashboard |
+| [HR Workforce Dashboard](https://github.com/codeabdo/HR_Project_Dashboard) | Salary, overtime and headcount across 689 employees, 20 departments and 5 countries | Excel, PivotTables, Slicers |
+| [SuperStore Sales Dashboard](https://github.com/codeabdo/SuperStore_Sales_Dashboard) | 9,994 order lines from 2014 to 2017: sales, profit and the margin gap between categories | Excel, Power Query, Power Pivot |
+| [Sales & Supply Chain Dashboard](https://github.com/codeabdo/Supplychain_Analytics_Dashboard) | 25,000 orders on a star schema: revenue, margin, warehouse and supplier performance | Excel, star schema, KPIs |
+| [Data Cleaning Practice: 10K Track Spotify Dataset](https://github.com/codeabdo/Spotify_Data_Cleaning) | Cleaning decisions and exploratory analysis on a 10,000-row dataset | Python, pandas, matplotlib |
+
+## Skills
+
+SQL · Python (pandas, NumPy, matplotlib) · Power BI · Excel (Power Query, Power Pivot, PivotTables) · Tableau
