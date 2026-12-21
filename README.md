@@ -4,7 +4,7 @@
 
 Business Intelligence student at Helwan National University. I clean data, model it, and build dashboards that answer a specific business question.
 
-[LinkedIn](https://www.linkedin.com/in/abdelrahman-magdy-dev/) · [Email](mailto:mjdyb659@gmail.com) · [WhatsApp](https://wa.me/201017502446)
+[Portfolio](https://abdelrahman-magdy-portfolio-beta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-magdy-dev/) · [Email](mailto:mjdyb659@gmail.com) · [WhatsApp](https://wa.me/201017502446)
 
 ## Projects
 
